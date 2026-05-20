@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;com.info.SetterInjection&apos; to &apos;com.info&apos;&#x0D;&#x0A;- Original project: &apos;SetterInjection&apos;&#x0D;&#x0A;- Original element: &apos;SetterInjection/src/main/java/com.info.SetterInjection&apos;&#x0D;&#x0A;- Renamed element: &apos;SetterInjection/src/main/java/com.info&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;com.info.SetterInjection&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.info.SetterInjection" name="com.info" qualified="false" references="true" stamp="1776228261695" textual="false" version="1.0"/>
+</session>

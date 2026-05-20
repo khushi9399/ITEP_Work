@@ -1,0 +1,15 @@
+package com.ecommerce.controller;
+
+import org.springframework.web.bind.annotation.RestController;
+
+import com.ecommerce.service.OrderService;
+
+@RestController
+public class OrderController {
+
+	private OrderService orderService;
+	
+	public OrderController(OrderService orderService) {
+		this.orderService = orderService;
+	}
+}

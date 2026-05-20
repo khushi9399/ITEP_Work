@@ -1,0 +1,14 @@
+package com.info.service;
+
+import org.springframework.stereotype.Service;
+
+import com.info.repo.ProductRepository;
+
+@Service
+public class ProductService {
+	private final ProductRepository productRepo;
+	
+	public ProductService(ProductRepository productRepo) {
+		this.productRepo = productRepo;
+	}
+}

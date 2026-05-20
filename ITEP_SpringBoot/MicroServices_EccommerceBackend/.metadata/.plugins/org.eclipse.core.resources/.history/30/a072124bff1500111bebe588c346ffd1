@@ -1,0 +1,21 @@
+package com.ecommerce.controller;
+
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.ecommerce.entity.Order;
+import com.ecommerce.service.OrderService;
+
+@RestController
+public class OrderController {
+
+	private OrderService orderService;
+	
+	public OrderController(OrderService orderService) {
+		this.orderService = orderService;
+	}
+	
+	public ResponseEntity<?> saveOrder(Order order){
+		return null;
+	}
+}

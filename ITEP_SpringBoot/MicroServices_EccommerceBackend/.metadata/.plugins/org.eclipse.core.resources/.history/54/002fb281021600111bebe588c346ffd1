@@ -1,0 +1,11 @@
+package com.eccommerce.externalservice;
+
+import org.springframework.cloud.openfeign.FeignClient;
+
+@FeignClient(name = "USERMICROSERVICE")
+public class UserFeignClient {
+
+	public Object getUserById(int id) {
+		return null;
+	}
+}

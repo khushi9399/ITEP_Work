@@ -1,0 +1,57 @@
+package com.info;
+
+import java.util.Arrays;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.Transaction;
+import org.hibernate.cfg.Configuration;
+
+import com.info.entity.Department;
+import com.info.entity.Employee;
+
+
+/**
+ * Hello world!
+ *
+ */
+public class App 
+{
+    public static void main( String[] args )
+    {
+//    	System.out.println("Hello");
+    	
+        Configuration configuration = new Configuration();
+        configuration.configure();
+        
+        SessionFactory sf = configuration.buildSessionFactory();
+        
+        Session session = sf.openSession();
+        
+        Transaction transaction = session.beginTransaction();
+        
+        Department dept = new Department();
+        dept.setDepartment_name("IT");
+        
+        Employee emp1 = new Employee();
+        emp1.setName("Khushi");
+        emp1.setAge("22");
+        emp1.setDepartment(dept);
+        
+        Employee emp2 = new Employee();
+        emp2.setName("Anisha");
+        emp2.setAge("20");
+        emp2.setDepartment(dept);
+        
+        dept.setEmployee(Arrays.asList(emp1,emp2));
+        
+        session.persist(dept);
+        
+        transaction.commit();
+        
+        session.close();
+        
+        sf.close();
+        
+    }
+}

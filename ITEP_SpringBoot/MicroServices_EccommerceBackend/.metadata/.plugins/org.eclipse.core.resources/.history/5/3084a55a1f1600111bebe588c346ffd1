@@ -1,0 +1,25 @@
+package com.ecommerce.service;
+
+import org.springframework.stereotype.Service;
+
+import com.eccommerce.externalservice.UserFeignClient;
+import com.ecommerce.dto.UserDTO;
+import com.ecommerce.entity.Order;
+import com.ecommerce.repo.OrderRepository;
+
+@Service
+public class OrderService {
+
+	private OrderRepository orderRepo;
+	private UserFeignClient userClient;
+	
+	public OrderService(OrderRepository orderRepo, UserFeignClient userClient){
+		this.orderRepo = orderRepo;
+		this.userClient = userClient;
+	}
+	
+	public Order saveOrder(Order order, String token) {
+		UserDTO dto = userClient.fetchUserById(order.getUserId());
+		return orderRepo.save(order);
+	}
+}

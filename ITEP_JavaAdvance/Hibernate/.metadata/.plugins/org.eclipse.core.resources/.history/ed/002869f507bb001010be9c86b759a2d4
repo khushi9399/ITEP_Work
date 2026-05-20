@@ -1,0 +1,5 @@
+package com.info.testhibernate.Entity;
+
+public class Product {
+
+}

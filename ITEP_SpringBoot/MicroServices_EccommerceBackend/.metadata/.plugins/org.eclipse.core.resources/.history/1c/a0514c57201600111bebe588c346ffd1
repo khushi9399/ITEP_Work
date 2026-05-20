@@ -1,0 +1,5 @@
+package com.eccommerce.externalservice;
+
+public interface ProductFeignClient {
+
+}
